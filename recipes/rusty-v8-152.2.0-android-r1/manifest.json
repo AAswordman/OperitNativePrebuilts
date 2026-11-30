@@ -1,0 +1,29 @@
+{
+  "configuration": {
+    "recipe": 1,
+    "version": "152.2.0",
+    "target": "aarch64-linux-android",
+    "gn": {
+      "target_os": "android",
+      "target_cpu": "arm64",
+      "v8_target_cpu": "arm64",
+      "use_sysroot": true,
+      "treat_warnings_as_errors": false,
+      "android_ndk_api_level": 24,
+      "android_ndk_version": "28.2.13676358",
+      "v8_jitless": false,
+      "v8_enable_webassembly": true,
+      "v8_enable_sandbox": false,
+      "v8_enable_pointer_compression": false,
+      "cppgc_enable_caged_heap": false,
+      "v8_enable_temporal_support": false,
+      "use_custom_libcxx": true,
+      "android_static_analysis": "off"
+    }
+  },
+  "sha256": {
+    "librusty_v8.a": "f6473adc158002977acee72e4e22224d9668e141ab4a6b2ee28d21690e8c3a1e",
+    "src_binding.rs": "3ad5c04bb19f262204822be904ae93be483351a6013d26749314ebea4dd314cf",
+    "args.gn": "b2a45dce89c3f86694d4c0c7e217a5513fd4eef3d5a8ba1ec4f768c7ae1ef40b"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "crate": {
+    "name": "v8",
+    "version": "152.2.0",
+    "source": "registry+https://github.com/rust-lang/crates.io-index",
+    "checksum": "a10fe1a92da5c32c7c7f838ce36c0ccfcfd5edf0865b58bdde820aa64cea9888",
+    "dependencies": [
+      "bindgen",
+      "bitflags 2.13.2",
+      "fslock",
+      "gzip-header",
+      "home",
+      "miniz_oxide 0.8.9",
+      "paste",
+      "temporal_capi",
+      "which"
+    ]
+  },
+  "upstream_v8_revision": "c4ca1eccb90c5464d826b7713dc27178a53b0cfe",
+  "recipe_reference_repository": "https://github.com/AAswordman/Operit2",
+  "recipe_reference_commit": "62b23330cc49bf2a226eeb01aea8c8b679cfa1dd",
+  "original_build_commit": null,
+  "note": "Imported from an existing locally compiled cache. The original Operit2 build commit was not recorded. The complete configuration and all artifact SHA-256 hashes have been verified; recipe snapshots describe source preparation. No byte-for-byte reproducibility claim is made."
+}
